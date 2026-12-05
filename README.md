@@ -21,6 +21,15 @@ analysis, with evidence-gated liquid-hydrogen utilities.
 > identifies the original DOI or official download page, the evidence used,
 > and the limits of each comparison.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Public API](#public-api)
+- **Getting started** · [Installation](#installation) · [LPG inverse-analysis example](#lpg-inverse-analysis-example) · [LH2 evidence-gated example](#lh2-evidence-gated-example)
+- **Evidence and limitations** · [Validation-data policy](#validation-data-policy) · [Scope and safety](#scope-and-safety)
+- **License and citation** · [Citation and release history](#citation-and-release-history) · [License](#license)
+<!-- readme-navigation:end -->
+
 ## Installation
 
 ```bash
